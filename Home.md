@@ -9,7 +9,7 @@ Welcome to the cpp wiki!
 任务对我来说有些艰巨，感觉更适合由我司的首席技术专家来操刀。不过，抱着未来成为首席技术专家的梦想，仗着1024K的脸皮厚度，
 决定借此契机整理完善自己的学习路线图。
 
-# 任何领域的卓越成就都只能通过一生的努力来获得
+## 任何领域的卓越成就都只能通过一生的努力来获得
 
 ![](https://coolshell.cn/wp-content/uploads/2010/03/Teach_Youself_CPP_21days.jpg)
 
@@ -34,26 +34,35 @@ Welcome to the cpp wiki!
 
 ## 设计思想
 * 面向对象
-* [设计模式] (http://www.oodesign.com/)
+* [设计模式](http://www.oodesign.com/)
 
-##常用库 
+## 常用库 
 * C++ STL
 * BOOST
-
-
-## 
+* BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 
 ## GDB
 
+# 再多学一门语言
+## 我的语言清单
+* C++
+* Java
+* _Python_
+* _Shell_
 
+## 别人的语言清单
+_一门支持类抽象（class abstraction）的语言（如Java或C++）_
 
-## BOOST
-## BOOST：：Turtle
+_一门支持函数抽象（functional abstraction）的语言（如Lisp）_
 
-## 再多学一门语言
-## 开源社区 github
+_一门支持句法抽象（syntactic abstraction）的语言（如Lisp）_
 
+_一门支持说明性规约（declarative specification）的语言（如Prolog或C++模版）_
+
+_一门支持协程（coroutine）的语言（如Icon或Scheme）_
+
+_一门支持并行处理（parallelism）的语言（如Sisal, Clojure or Go）_
 
 # 参考资料
 
