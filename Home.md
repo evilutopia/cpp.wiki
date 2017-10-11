@@ -25,8 +25,7 @@ Welcome to the cpp wiki!
 
 ## Roading Map
 ### [语言基础](http://www.cbkihong.com/download/cpprm.pdf)
-* 了解C++基本语法 [Learning C++](https://www.tutorialspoint.com/cplusplus/)
-
+* C++基本语法 [Learning C++](https://www.tutorialspoint.com/cplusplus/)
 * 掌握面向对象的设计思想
 ### 编译原理
 * 编译过程 [The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)
@@ -37,7 +36,7 @@ Welcome to the cpp wiki!
 ## 编码规范
 http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/
 ## GDB
-## 设计模式
+## [设计模式] (http://www.oodesign.com/)
 ## 面向对象
 
 ## BOOST
