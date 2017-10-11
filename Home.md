@@ -20,6 +20,7 @@ https://coolshell.cn/
 
 ![](https://coolshell.cn/wp-content/uploads/2010/03/Teach_Youself_CPP_21days.jpg)
 
+
 ## C++基础
 
 ## C++ STL
@@ -51,5 +52,8 @@ http://www.cbkihong.com/download/cpprm.pdf
 
 learning source
 https://www.tutorialspoint.com/cplusplus/cpp_useful_resources.htm
+
+Teach Yourself Programming in Ten Years
+http://norvig.com/21-days.html
 
 
