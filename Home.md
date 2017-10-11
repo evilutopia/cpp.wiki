@@ -23,6 +23,8 @@ https://www.tutorialspoint.com/cplusplus/cpp_useful_resources.htm
 ## C++ STL
 
 ## C++基础
+## 设计模式
+## 面向对象
 
 ## 编码规范
 
