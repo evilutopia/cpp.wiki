@@ -10,20 +10,6 @@ Welcome to the cpp wiki!
 决定借此契机整理完善自己的学习路线图
 
 
-# 参考资料
-
-blogs
-
-http://www.stroustrup.com/
-
-C++11
-https://zh.wikipedia.org/wiki/C%2B%2B11
-
-roadmap
-http://www.cbkihong.com/download/cpprm.pdf
-
-learning source
-https://www.tutorialspoint.com/cplusplus/cpp_useful_resources.htm
 
 陈皓
 https://coolshell.cn/
@@ -51,5 +37,19 @@ http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/conte
 ## 开源社区 github
 
 
+# 参考资料
+
+blogs
+
+http://www.stroustrup.com/
+
+C++11
+https://zh.wikipedia.org/wiki/C%2B%2B11
+
+roadmap
+http://www.cbkihong.com/download/cpprm.pdf
+
+learning source
+https://www.tutorialspoint.com/cplusplus/cpp_useful_resources.htm
 
 
