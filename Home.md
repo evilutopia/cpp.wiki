@@ -1,6 +1,17 @@
 
 Welcome to the cpp wiki!
 
+# 引言
+
+最近接到一个任务，为部门编写一份C++学习路线图。
+回想了一下5年来使用C++的经历，发现好像也没有学会什么，
+看到STL、模板和泛型，就会感到头大。
+调试CORE文件也没有那么的心应手。
+任务对我来说有些艰巨，感觉更适合由我司的首席技术专家来操刀。
+不过，抱着未来成为首席技术专家的梦想，仗着1024K的脸皮厚度，
+决定借此契机整理完善自己的学习路线图
+
+
 # 参考资料
 
 blogs
@@ -16,22 +27,30 @@ http://www.cbkihong.com/download/cpprm.pdf
 learning source
 https://www.tutorialspoint.com/cplusplus/cpp_useful_resources.htm
 
+陈皓
+https://coolshell.cn/
+
 # 学习路线图
+
+## 任何领域的卓越成就都只能通过一生的努力来获得
+
+![](https://coolshell.cn/wp-content/uploads/2010/03/Teach_Youself_CPP_21days.jpg)
 
 ## C++基础
 
 ## C++ STL
 
 ## C++基础
+## 编码规范
+http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/
+
 ## 设计模式
 ## 面向对象
-
-## 编码规范
 
 ## BOOST
 ## BOOST：：Turtle
 
-http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/
+
 
 
 
