@@ -42,6 +42,10 @@ Welcome to the cpp wiki!
     vector, array, deque, map等
 
 * BOOST
+
+    filesystem, date_time, algorithm, thread, asio
+    
+    function&bind, regex,
 * BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 ## 工具列表
