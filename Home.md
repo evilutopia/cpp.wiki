@@ -24,11 +24,13 @@ Welcome to the cpp wiki!
 * 了解你的计算机
 
 ## Roading Map
-### [C++基础](http://www.cbkihong.com/download/cpprm.pdf)
-* [了解C++基本语法](https://www.tutorialspoint.com/cplusplus/cpp_standard_library.htm)
-* [了解C++代码的编译过程](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)
-* 掌握面向对象的设计思想
+### [语言基础](http://www.cbkihong.com/download/cpprm.pdf)
+* 了解C++基本语法 [Learning C++](https://www.tutorialspoint.com/cplusplus/)
 
+* 掌握面向对象的设计思想
+### 编译原理
+* 编译过程 [The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)
+* [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)
 
 ## C++ STL
 
