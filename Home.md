@@ -23,12 +23,15 @@ Welcome to the cpp wiki!
 * 让程序更好维护
 * 了解你的计算机
 
+## Roading Map
+### [C++基础](http://www.cbkihong.com/download/cpprm.pdf)
+[了解C++基本语法](https://www.tutorialspoint.com/cplusplus/cpp_standard_library.htm)
+[了解C++代码的编译过程](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)
+掌握面向对象的设计思想
 
-## C++基础
 
 ## C++ STL
 
-## C++基础
 ## 编码规范
 http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/
 ## GDB
