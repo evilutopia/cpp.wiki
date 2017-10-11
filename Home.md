@@ -30,19 +30,27 @@ Welcome to the cpp wiki!
 
 ## 编译原理
 * 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
-* [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)
+* 目标代码 《[Object Code](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)》
 
 ## 设计思想
 * 面向对象
-* [设计模式](http://www.oodesign.com/)
+* 设计模式 《[Design Pattern](http://www.oodesign.com/)》
 
 ## 常用库 
 * C++ STL
+
+    vector, array, deque, map等
+
 * BOOST
 * BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
+## 工具列表
+* GDB 数量使用GDB进行调试
+* BOOST Build System 通过b2进行程序编译
 
-## GDB
+    概念 《[BuildSystem b2 jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
+
+    指引 《[Tutorial](http://www.boost.org/build/tutorial.html)》
 
 # 再多学一门语言
 ## 我的语言清单
@@ -52,17 +60,12 @@ Welcome to the cpp wiki!
 * _Shell_
 
 ## 别人的语言清单
-_一门支持类抽象（class abstraction）的语言（如Java或C++）_
-
-_一门支持函数抽象（functional abstraction）的语言（如Lisp）_
-
-_一门支持句法抽象（syntactic abstraction）的语言（如Lisp）_
-
-_一门支持说明性规约（declarative specification）的语言（如Prolog或C++模版）_
-
-_一门支持协程（coroutine）的语言（如Icon或Scheme）_
-
-_一门支持并行处理（parallelism）的语言（如Sisal, Clojure or Go）_
+* 一门支持类抽象（class abstraction）的语言（如Java或C++）
+* 一门支持函数抽象（functional abstraction）的语言（如Lisp）
+* 一门支持句法抽象（syntactic abstraction）的语言（如Lisp）
+* 一门支持说明性规约（declarative specification）的语言（如Prolog或C++模版）
+* 一门支持协程（coroutine）的语言（如Icon或Scheme）
+* 一门支持并行处理（parallelism）的语言（如Sisal, Clojure or Go）
 
 # 参考资料
 
