@@ -43,7 +43,7 @@ Welcome to the cpp wiki!
 
 * BOOST
 
-    filesystem, date_time, algorithm, thread, asio
+    filesystem, date_time, chrono, algorithm, thread, asio,
     
     function&bind, regex,
 * BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
