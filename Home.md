@@ -9,9 +9,7 @@ Welcome to the cpp wiki!
 任务对我来说有些艰巨，感觉更适合由我司的首席技术专家来操刀。不过，抱着未来成为首席技术专家的梦想，仗着1024K的脸皮厚度，
 决定借此契机整理完善自己的学习路线图。
 
-# 学习路线图
-
-## 任何领域的卓越成就都只能通过一生的努力来获得
+# 任何领域的卓越成就都只能通过一生的努力来获得
 
 ![](https://coolshell.cn/wp-content/uploads/2010/03/Teach_Youself_CPP_21days.jpg)
 
@@ -23,21 +21,32 @@ Welcome to the cpp wiki!
 * 让程序更好维护
 * 了解你的计算机
 
-## Roading Map
-### [语言基础](http://www.cbkihong.com/download/cpprm.pdf)
-* C++基本语法 [Learning C++](https://www.tutorialspoint.com/cplusplus/)
-* 掌握面向对象的设计思想
-### 编译原理
-* 编译过程 [The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)
+# 学习路线图
+
+## [语言基础]()
+* C++基本语法 《[Learning C++](https://www.tutorialspoint.com/cplusplus/)》
+* 基本语法总结 《[Basic C++ roadmap](http://www.cbkihong.com/download/cpprm.pdf)》
+* 代码编写规范 《[Goole Code Style](http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)》
+
+## 编译原理
+* 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
 * [目标代码](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)
 
-## C++ STL
+## 设计思想
+* 面向对象
+* [设计模式] (http://www.oodesign.com/)
 
-## 编码规范
-http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/
+##常用库 
+* C++ STL
+* BOOST
+
+
+## 
+
+
 ## GDB
-## [设计模式] (http://www.oodesign.com/)
-## 面向对象
+
+
 
 ## BOOST
 ## BOOST：：Turtle
