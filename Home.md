@@ -23,10 +23,12 @@ Welcome to the cpp wiki!
 
 # 学习路线图
 
-## [语言基础]()
+## 语言基础
 * C++基本语法 《[Learning C++](https://www.tutorialspoint.com/cplusplus/)》
 * 基本语法总结 《[Basic C++ roadmap](http://www.cbkihong.com/download/cpprm.pdf)》
 * 代码编写规范 《[Goole Code Style](http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)》
+* 书籍列表
+  《C++ Primer》
 
 ## 编译原理
 * 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
@@ -60,9 +62,9 @@ Welcome to the cpp wiki!
 《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 ## 工具列表
-* GDB 数量使用GDB进行调试
-* WinGbg 数量使用GDB进行调试
-* BOOST Build System 通过b2进行程序编译
+* GDB
+* WinGbg
+* Boost Build System 通过b2进行程序编译
 
     概念 《[BuildSystem b2 jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
 
@@ -72,6 +74,8 @@ Welcome to the cpp wiki!
 ????
 
 ### 数据库
+
+* 
 
 ### 操作系统
 
