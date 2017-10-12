@@ -56,10 +56,12 @@ Welcome to the cpp wiki!
 
     boost::property_tree
 
-* BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
+* BOOST::TURTLE  
+《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 ## 工具列表
 * GDB 数量使用GDB进行调试
+* WinGbg 数量使用GDB进行调试
 * BOOST Build System 通过b2进行程序编译
 
     概念 《[BuildSystem b2 jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
@@ -68,6 +70,16 @@ Welcome to the cpp wiki!
 
 ## 需求分析
 ????
+
+### 数据库
+
+### 操作系统
+
+熟悉linux操作系统
+
+Windows 操作系统
+
+
 
 # 再多学一门语言
 ## 我的语言清单
