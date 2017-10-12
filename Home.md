@@ -36,8 +36,6 @@ Welcome to the cpp wiki!
 * 面向对象
 * 设计模式 《[Design Pattern](http://www.oodesign.com/)》
 
-## 需求分析
-????
 
 ## 常用库 
 * C++ STL
@@ -65,6 +63,9 @@ Welcome to the cpp wiki!
     概念 《[BuildSystem b2 jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
 
     指引 《[Tutorial](http://www.boost.org/build/tutorial.html)》
+
+## 需求分析
+????
 
 # 再多学一门语言
 ## 我的语言清单
