@@ -36,6 +36,9 @@ Welcome to the cpp wiki!
 * 面向对象
 * 设计模式 《[Design Pattern](http://www.oodesign.com/)》
 
+## 需求分析
+????
+
 ## 常用库 
 * C++ STL
 
@@ -43,9 +46,16 @@ Welcome to the cpp wiki!
 
 * BOOST
 
-    filesystem, date_time, chrono, algorithm, thread, asio,
-    
+    boost::filesystem,
+    date_time, 
+    chrono, 
+    algorithm, 
+    thread, 
+    asio,
+
     function&bind, regex,
+
+    tcp, udp
 * BOOST.TURTLE  《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 ## 工具列表
