@@ -32,6 +32,7 @@ Welcome to the cpp wiki!
 ## 编译原理
 * 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
 * 目标代码 《[Object Code](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)》
+* [How C++ Works: Understanding Compilation](https://www.toptal.com/c-plus-plus/c-plus-plus-understanding-compilation)
 
 ## 设计思想
 * 面向对象
@@ -159,6 +160,10 @@ Windows 操作系统
 blogs
 
 http://www.stroustrup.com/
+
+https://herbsutter.com/
+
+https://isocpp.org/
 
 C++11
 https://zh.wikipedia.org/wiki/C%2B%2B11
