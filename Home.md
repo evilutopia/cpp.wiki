@@ -104,7 +104,7 @@ Windows 操作系统
 
 # 书籍列表
 [The Definitive C++ Book Guide and List](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
-
+[中文版本](http://coredumper.cn/index.php/2017/05/21/c_plus_plus_booklist/)
 ## Beginner
 
 ### Introductory, no previous programming experience
