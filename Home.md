@@ -180,4 +180,7 @@ http://norvig.com/21-days.html
 陈皓
 https://coolshell.cn/
 
+top 3% of freelance talent
+https://www.toptal.com/
+
 
