@@ -83,6 +83,9 @@ Welcome to the cpp wiki!
 
 熟悉linux操作系统
 
+[The Unix family tree](https://www.computerworld.com/article/2524660/operating-systems/the-unix-family-tree.html)
+[Unix turns 40](https://www.computerworld.com/article/2524456/linux/unix-turns-40--the-past--present-and-future-of-a-revolutionary-os.html)
+
 Windows 操作系统
 
 
