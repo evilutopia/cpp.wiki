@@ -96,7 +96,7 @@ Welcome to the cpp wiki!
 
   [Unix turns 40](https://www.computerworld.com/article/2524456/linux/unix-turns-40--the-past--present-and-future-of-a-revolutionary-os.html)
 
-   https://www.slideshare.net/raghusiddarth/memory-management-in-linux-11551521
+   [Memory Management](https://www.slideshare.net/raghusiddarth/memory-management-in-linux-11551521)
 
 * Windows 操作系统
 
