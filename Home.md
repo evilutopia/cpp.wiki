@@ -29,7 +29,7 @@ Welcome to the cpp wiki!
 * 代码编写规范 《[Goole Code Style](http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)》
 
 
-## 编译原理
+## 编译过程
 * 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
 * 目标代码 《[Object Code](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)》
 * [How C++ Works: Understanding Compilation](https://www.toptal.com/c-plus-plus/c-plus-plus-understanding-compilation)
