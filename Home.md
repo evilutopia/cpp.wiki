@@ -28,11 +28,17 @@ Welcome to the cpp wiki!
 * 基本语法总结 《[Basic C++ roadmap](http://www.cbkihong.com/download/cpprm.pdf)》
 * 代码编写规范 《[Goole Code Style](http://zh-google-styleguide.readthedocs.io/en/latest/google-cpp-styleguide/contents/)》
 
-
 ## 编译过程
 * 编译过程 《[The C++ compilation process](http://faculty.cs.niu.edu/~mcmahon/CS241/Notes/compile.html)》
 * 目标代码 《[Object Code](https://zh.wikipedia.org/wiki/%E7%9B%AE%E6%A0%87%E4%BB%A3%E7%A0%81)》
 * [How C++ Works: Understanding Compilation](https://www.toptal.com/c-plus-plus/c-plus-plus-understanding-compilation)
+
+## 编译工具
+* Boost Build System 通过b2进行程序编译
+
+    概念 《[difference between BuildSystem and b2 and  jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
+
+    指引 《[Tutorial](http://www.boost.org/build/tutorial.html)》
 
 ## 设计思想
 * 面向对象
@@ -64,11 +70,6 @@ Welcome to the cpp wiki!
 ## 工具列表
 * GDB
 * WinGbg
-* Boost Build System 通过b2进行程序编译
-
-    概念 《[BuildSystem b2 jam](http://www.boost.org/build/doc/html/bbv2/faq/names.html)》
-
-    指引 《[Tutorial](http://www.boost.org/build/tutorial.html)》
 
 ## 需求分析
 
