@@ -44,6 +44,9 @@ Welcome to the cpp wiki!
 * 面向对象
 * 设计模式 《[Design Pattern](http://www.oodesign.com/)》
 
+## 数据结构及算法
+
+https://www.cprogramming.com/algorithms-and-data-structures.html
 
 ## 常用库 
 * C++ STL
