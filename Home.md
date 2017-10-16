@@ -48,6 +48,11 @@ Welcome to the cpp wiki!
 
 https://www.cprogramming.com/algorithms-and-data-structures.html
 
+熟练掌握常用的数据结构如栈、队列、堆、哈希表等常用数据结构的使用方法和使用场景。
+了解算法的基本知识（如时间复杂度、空间复杂度等）及常用算法（如排序算法、搜索算法等）
+
+
+
 ## 常用库 
 * C++ STL
 
@@ -70,7 +75,7 @@ https://www.cprogramming.com/algorithms-and-data-structures.html
 * Boost::Test  
 《[通过Test编写测试用例](http://www.boost.org/doc/libs/1_65_1/libs/test/doc/html/index.html)》
 
-* Boost::Turtle 
+* Turtle 
 《[通过Turtle编写测试用例](http://turtle.sourceforge.net/turtle/getting_started.html)》
 
 
