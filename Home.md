@@ -130,6 +130,11 @@ https://www.cprogramming.com/algorithms-and-data-structures.html
 * 一门支持协程（coroutine）的语言（如Icon或Scheme）
 * 一门支持并行处理（parallelism）的语言（如Sisal, Clojure or Go）
 
+
+## [怎样写好业务代码——那些年领域建模教会我的东西](https://segmentfault.com/a/1190000010220247)
+## [Domain-Driven Design领域驱动设计](http://www.cnblogs.com/netfocus/archive/2011/10/10/2204949.html)
+
+
 # 书籍列表
 [The Definitive C++ Book Guide and List](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
 [中文版本](http://coredumper.cn/index.php/2017/05/21/c_plus_plus_booklist/)
